@@ -26,3 +26,7 @@ This repository follows the owner's **modular-by-default** engineering policy. A
 - If a safe seam cannot be established, leave code intact and record the prerequisite characterization tests and specification instead of risking a break.
 
 This policy affects **future code immediately**. Legacy conversion is progressive and must remain feature-compatible.
+
+## Circuit Drift Labs branding
+
+Follow [CDL_BRANDING.md](CDL_BRANDING.md) for all new or updated user-facing pages. Preserve the local official logo, shared theme and visible CDL homepage link; keep project names, licensing and functionality intact. Include local brand assets in published builds and existing offline caches. Do not introduce remote font, logo or script dependencies for branding.
