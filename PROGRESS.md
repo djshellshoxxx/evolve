@@ -248,10 +248,10 @@ Key new files (planned):
 - `Source/Engine/Entropy.h/.cpp` — entropy pool + PRNG stirring
 - `Source/Engine/ModBank.h` — per-cell multi-rate LFO bank (Voss–McCartney shaped)
 - `Source/Engine/Descriptors.h/.cpp` — flatness / flux / centroid / roughness, RT-safe
-- `Source/Engine/Novelty.h/.cpp` — behaviour archive + MAP-Elites grid + novelty scoring
+- `Source/Engine/Novelty.h` — behaviour archive + MAP-Elites grid + novelty scoring (header-only)
 - `Source/Engine/WorldSeed.h` — per-run randomised ecology character
 - `Source/Engine/ScoreSystem.h/.cpp` — score, combo, events, high-score table I/O
-- `Source/Engine/MicInput.h/.cpp` — mic capture + feedback protection
+- `Source/Engine/Ingest.h/.cpp` (`MicInput` class) — mic capture + feedback protection
 - `Source/GUI/WaveField.h/.cpp` — 2D wave simulation for click/drag ripples
 - `Source/GUI/ScoreHud.h/.cpp` — score / combo / event toasts / high-score table
 
@@ -774,7 +774,7 @@ Remaining milestones (resume at the first unchecked):
 - [x] S3 Sound collection + WAV export: capture collected sounds (orb/game
       rewards, colony snapshots) and export them as 24-bit WAV files.
 - [x] S4 Audit + bug fix pass; S5 optimisation + tests (ctest all green).
-- [ ] S6 CLAP via clap-juce-extensions; CI release job builds Windows
+- [x] S6 CLAP via clap-juce-extensions; CI release job builds Windows
       standalone .exe + VST3 + CLAP, Linux standalone + VST3 + CLAP, and
       publishes a GitHub release.
 - [ ] S7 PR to main, green CI, merge.

@@ -1,6 +1,6 @@
 # MUTAGEN Deep Progression Specification
 
-Status: implementation target for the deep-progression phase.
+Status: implemented (`Source/Engine/Progression.h`, `Source/Engine/ProgressionSystem.*`, `Tests/ProgressionTest.cpp`); this document is the reference for the design.
 
 ## Goal
 

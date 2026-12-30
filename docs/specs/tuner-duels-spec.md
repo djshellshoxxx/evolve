@@ -1,6 +1,6 @@
 # Spec 3: The Tuner Duels (tension and resolution bosses)
 
-Status: planned. Build order: second. Depends on: Storyline (Tuner, acts, endings); no new audio systems.
+Status: engine and tests shipped (`Source/Engine/TunerDuel.h`, `Tests/TunerDuelTest.cpp`); hum-duel mic mode pending. Build order: second. Depends on: Storyline (Tuner, acts, endings); no new audio systems.
 
 ## Goal
 The Tuner becomes a recurring opponent. He quantises the dish onto a rigid grid; the player breaks it by resolving his dissonances correctly.

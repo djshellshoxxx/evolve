@@ -440,7 +440,7 @@ note must not.
 Source/Engine/
   Entropy.*        entropy pool: random_device, timer jitter, audio LSBs, gestures
   WorldSeed.h      the per-run rules
-  Genome.*         34 traits, 14 of them modulation
+  Genome.*         34 traits, 13 of them modulation
   ModBank.h        six LFO lanes per cell, 0.003 Hz .. 26 Hz, Voss-McCartney summed
   Cells.*          the three species and their DSP
   Novelty.h        behaviour descriptors, novelty archive, MAP-Elites, stagnation

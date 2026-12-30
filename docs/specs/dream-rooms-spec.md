@@ -1,6 +1,6 @@
 # Spec 2: Dream Rooms (acoustic spaces that change the rules)
 
-Status: planned. Build order: third (needs the most audio work). Depends on: nothing hard; benefits from the Phantom's reply voice.
+Status: engine and tests shipped (`Source/Engine/DreamRooms.h`, `Tests/DreamRoomsTest.cpp`); mic-seeded rooms pending. Build order: third (needs the most audio work). Depends on: nothing hard; benefits from the Phantom's reply voice.
 
 ## Goal
 Occasionally the dish melts into a surreal architectural space whose *one altered law of sound* is the puzzle. Solving it gives a collectible "room tone", a lexicon entry, and a replayable toy in the journal.

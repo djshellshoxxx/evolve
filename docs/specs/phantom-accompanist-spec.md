@@ -1,6 +1,6 @@
 # Spec 1: The Phantom Accompanist (call and response)
 
-Status: planned. Build order: first. Depends on: Spec 4 groundwork (live input analyser), but ships with a mouse/MIDI-only mode first.
+Status: engine and tests shipped (`Source/Engine/Phantom.h`, `Tests/PhantomTest.cpp`) in mouse/MIDI mode; mic-driven modes pending (no `LiveAnalyser`). Build order: first. Depends on: Spec 4 groundwork (live input analyser), but ships with a mouse/MIDI-only mode first.
 
 ## Goal
 The colony answers the player. A new character, the Phantom (Echo's unreleased twin), sings a short motif; the player answers by clicking cells, playing MIDI keys, or (once the analyser lands) humming. The Phantom reacts to *how* the answer relates to the call. Rewards musical variation over exact copying.
