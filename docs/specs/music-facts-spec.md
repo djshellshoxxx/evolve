@@ -1,6 +1,6 @@
 # Spec 8: The Music Facts engine (30,000 educational facts)
 
-Status: planned (implementation starts now, with cheap-model helpers). Pure C++ core (`Source/Engine/MusicFacts.h/.cpp`), presented by a small overlay and demonstrated through the existing note/chord/effect commands.
+Status: shipped (see "As built" below). Pure C++ core (`Source/Engine/MusicFacts.h/.cpp`), presented by a small overlay and demonstrated through the existing note/chord/effect commands.
 
 ## Behaviour
 - Every 5 minutes of unpaused play, one fact is shown as text for about 6 seconds, then fades. Also granted as a bonus when the player wins a game or unlocks a skill.
